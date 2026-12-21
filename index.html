@@ -1,62 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>CupDrive Privacy Policy</title>
-<meta name="description" content="Privacy policy for the CupDrive Android app." />
-<style>
-  :root {
-    --bg: #0f0f0f;
-    --surface: #1a1a1a;
-    --border: #2a2a2a;
-    --text: #e8e8e8;
-    --muted: #9e9e9e;
-    --green: #90ee90;
-    --water: #29b6f6;
-    --warning: #ffb300;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.65;
-  }
-  main {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 32px 20px 64px;
-  }
-  header {
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 20px;
-    margin-bottom: 28px;
-  }
-  h1 { color: var(--green); font-size: 1.9rem; margin: 0 0 8px; }
-  h2 { color: var(--green); font-size: 1.15rem; margin: 32px 0 10px; }
-  h3 { color: var(--text); font-size: 1rem; margin: 22px 0 6px; }
-  p, li { color: var(--text); }
-  ul { padding-left: 22px; }
-  li { margin: 6px 0; }
-  a { color: var(--water); }
-  .meta { color: var(--muted); font-size: .92rem; }
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 16px 18px;
-    margin: 20px 0;
-  }
-  .summary { border-left: 4px solid var(--green); }
-  .note { color: var(--muted); font-size: .92rem; }
-  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th { color: var(--green); font-size: .9rem; }
-  footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; color: var(--muted); font-size: .9rem; }
-  code { background: #222; padding: 2px 5px; border-radius: 4px; font-size: .9em; }
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CupDrive Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the CupDrive Android app." />
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #9e9e9e;
+      --green: #90ee90;
+      --water: #29b6f6;
+      --warning: #ffb300;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    h1 { color: var(--green); font-size: 1.9rem; margin: 0 0 8px; }
+    h2 { color: var(--green); font-size: 1.15rem; margin: 32px 0 10px; }
+    h3 { color: var(--text); font-size: 1rem; margin: 22px 0 6px; }
+    p, li { color: var(--text); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--water); }
+    .meta { color: var(--muted); font-size: .92rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 20px 0;
+    }
+    .summary { border-left: 4px solid var(--green); }
+    .note { color: var(--muted); font-size: .92rem; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--green); font-size: .9rem; }
+    footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; color: var(--muted); font-size: .9rem; }
+    code { background: #222; padding: 2px 5px; border-radius: 4px; font-size: .9em; }
+  </style>
 </head>
 <body>
 <main>
@@ -112,7 +112,8 @@
     <em>Settings &rarr; Automatic address lookup</em>. When it is on, the coordinates may be sent by
     the Android platform to the operating system's geocoding provider (for example, Google) to
     perform the lookup. We do not operate that service and we do not receive or store the results on
-    any server. When lookup is off, only coordinates are shown.
+    any server. When lookup is off, no coordinates leave your device for geocoding and only
+    coordinates are shown.
   </p>
 
   <h3>Trip history and settings</h3>
@@ -141,17 +142,17 @@
   <h2>3. Permissions CupDrive requests</h2>
   <table>
     <thead>
-      <tr><th>Permission</th><th>Why it is used</th></tr>
+    <tr><th>Permission</th><th>Why it is used</th></tr>
     </thead>
     <tbody>
-      <tr>
-        <td>Precise / approximate location</td>
-        <td>Trip distance, start and end points, event coordinates and optional address lookup, only while recording a trip.</td>
-      </tr>
-      <tr>
-        <td>Internet</td>
-        <td>Allows the Android geocoding service to resolve addresses when address lookup is enabled.</td>
-      </tr>
+    <tr>
+      <td>Precise / approximate location</td>
+      <td>Trip distance, start and end points, event coordinates and optional address lookup, only while recording a trip.</td>
+    </tr>
+    <tr>
+      <td>Internet</td>
+      <td>Allows the Android geocoding service to resolve addresses when address lookup is enabled.</td>
+    </tr>
     </tbody>
   </table>
   <p class="note">
