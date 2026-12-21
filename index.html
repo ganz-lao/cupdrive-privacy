@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CupDrive Privacy Policy</title>
+<meta name="description" content="Privacy policy for the CupDrive Android app." />
+<style>
+  :root {
+    --bg: #0f0f0f;
+    --surface: #1a1a1a;
+    --border: #2a2a2a;
+    --text: #e8e8e8;
+    --muted: #9e9e9e;
+    --green: #90ee90;
+    --water: #29b6f6;
+    --warning: #ffb300;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+  }
+  h1 { color: var(--green); font-size: 1.9rem; margin: 0 0 8px; }
+  h2 { color: var(--green); font-size: 1.15rem; margin: 32px 0 10px; }
+  h3 { color: var(--text); font-size: 1rem; margin: 22px 0 6px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--water); }
+  .meta { color: var(--muted); font-size: .92rem; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 20px 0;
+  }
+  .summary { border-left: 4px solid var(--green); }
+  .note { color: var(--muted); font-size: .92rem; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--green); font-size: .9rem; }
+  footer { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; color: var(--muted); font-size: .9rem; }
+  code { background: #222; padding: 2px 5px; border-radius: 4px; font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>CupDrive Privacy Policy</h1>
+    <p class="meta">Effective date: [EFFECTIVE DATE] &middot; Last updated: [EFFECTIVE DATE]</p>
+    <p class="meta">Developer: [YOUR NAME OR STUDIO] &middot; Contact: <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a></p>
+  </header>
+
+  <div class="card summary">
+    <strong>In short:</strong> CupDrive works on your phone. Your trip data, scores and history are
+    stored locally on your device. We do not have a CupDrive account system, we do not upload your
+    trips to our servers, and we do not sell or share your data. Location is optional and used only
+    while you are recording a trip, to measure distance and show addresses you choose to view.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>
+    CupDrive is an Android app that estimates driving comfort using your phone's motion sensors,
+    optionally combined with GPS. In this policy, "CupDrive", "we", "us" and "our" refer to
+    [YOUR NAME OR STUDIO], the developer of the app.
+  </p>
+
+  <h2>2. Information the app uses</h2>
+
+  <h3>Motion sensor data</h3>
+  <p>
+    While a trip is being recorded, CupDrive reads your device's accelerometer and rotation sensors
+    to calculate stability, Cup Score and abnormal-event markers. This processing happens on your
+    device. Sensor readings are not sent to us.
+  </p>
+
+  <h3>Location data (optional)</h3>
+  <p>
+    If you grant location permission and start a trip, CupDrive uses your device's location
+    (precise or approximate) to:
+  </p>
+  <ul>
+    <li>measure the distance of the trip;</li>
+    <li>record the start and end points of the trip;</li>
+    <li>attach coordinates to abnormal driving events so you can review them later.</li>
+  </ul>
+  <p>
+    Location is accessed only while trip recording is active. CupDrive does not request or use
+    background location. If you deny location permission, the app still works using motion sensors,
+    but distance, speed and address features are unavailable.
+  </p>
+
+  <h3>Address lookup</h3>
+  <p>
+    CupDrive can turn coordinates into readable addresses using Android's system geocoding service.
+    Address lookup is enabled by default and can be turned off at any time in
+    <em>Settings &rarr; Automatic address lookup</em>. When it is on, the coordinates may be sent by
+    the Android platform to the operating system's geocoding provider (for example, Google) to
+    perform the lookup. We do not operate that service and we do not receive or store the results on
+    any server. When lookup is off, only coordinates are shown.
+  </p>
+
+  <h3>Trip history and settings</h3>
+  <p>
+    Trip summaries, scores, event markers, start/end points, distances and your preferences are
+    stored in the app's private storage on your device. We cannot access this data. You can delete
+    all saved trips at any time in <em>Settings &rarr; Clear trip history</em>. Uninstalling the app
+    removes its local data.
+  </p>
+
+  <h3>Sharing and saved images</h3>
+  <p>
+    When you tap <em>Share</em>, CupDrive creates a summary image on your device and hands it to the
+    Android share sheet. You choose the destination app. We do not receive a copy. When you tap
+    <em>Save image</em>, the image is written to your device's Pictures storage
+    (<code>Pictures/CupDrive</code> on Android 10 and later) and is not uploaded by us.
+  </p>
+
+  <h3>Diagnostics and analytics</h3>
+  <p>
+    The current version of CupDrive does not include advertising, analytics or third-party crash
+    reporting SDKs. If a future version adds diagnostics, this policy and the Google Play Data
+    Safety section will be updated before that version is released.
+  </p>
+
+  <h2>3. Permissions CupDrive requests</h2>
+  <table>
+    <thead>
+      <tr><th>Permission</th><th>Why it is used</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Precise / approximate location</td>
+        <td>Trip distance, start and end points, event coordinates and optional address lookup, only while recording a trip.</td>
+      </tr>
+      <tr>
+        <td>Internet</td>
+        <td>Allows the Android geocoding service to resolve addresses when address lookup is enabled.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">
+    CupDrive does not request background location, storage, contacts, camera, microphone, SMS or
+    advertising-ID permissions.
+  </p>
+
+  <h2>4. How your information is shared</h2>
+  <ul>
+    <li>We do not sell your personal data.</li>
+    <li>We do not use your data for advertising.</li>
+    <li>We do not upload your trip history to our servers.</li>
+    <li>
+      Data leaves your device only when you choose to share an image or text through the Android
+      share sheet, or when the operating system performs address lookup as described above.
+    </li>
+  </ul>
+
+  <h2>5. Data retention and deletion</h2>
+  <p>
+    Trip data remains on your device until you delete it in the app or uninstall CupDrive. Because
+    we do not hold your trip data on our servers, there is no server-side copy to delete. For
+    questions or deletion requests relating to any support communication you send us, contact
+    <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a>.
+  </p>
+
+  <h2>6. Security</h2>
+  <p>
+    CupDrive stores data in the app's private storage, which is protected by Android's app sandbox.
+    No method of storage is completely secure, but we design the app to minimize data leaving your
+    device.
+  </p>
+
+  <h2>7. Children's privacy</h2>
+  <p>
+    CupDrive is not directed to children under 13. We do not knowingly collect personal information
+    from children. If you believe a child has provided us information, contact us and we will address
+    it.
+  </p>
+
+  <h2>8. International users</h2>
+  <p>
+    CupDrive is designed to process trip data on your device. If you contact us, your message will
+    be handled in the country where we operate and subject to applicable law.
+  </p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>
+    We may update this policy to reflect changes to the app or legal requirements. The effective date
+    at the top will be revised, and material changes will be reflected in the app or store listing
+    where appropriate. Continued use of CupDrive after an update means you accept the revised policy.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>
+    Questions about this policy or your data:<br />
+    [YOUR NAME OR STUDIO]<br />
+    Email: <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a>
+  </p>
+
+  <footer>
+    &copy; [YEAR] [YOUR NAME OR STUDIO]. CupDrive is an Android application.
+    This page is the official privacy policy for CupDrive.
+  </footer>
+</main>
+</body>
+</html>
